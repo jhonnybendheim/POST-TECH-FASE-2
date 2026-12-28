@@ -1,0 +1,100 @@
+{
+  "vinhos_brutos": 1143,
+  "duplicados": 125,
+  "vinhos": 1018,
+  "alta": 137,
+  "pct_alta": 0.13457760314341846,
+  "modelo": "Random Forest",
+  "teste": {
+    "acuracia": 0.8784313725490196,
+    "acuracia_balanceada": 0.8054298642533937,
+    "precisao": 0.5333333333333333,
+    "revocacao": 0.7058823529411765,
+    "f1": 0.6075949367088608,
+    "precisao_media": 0.6825138660680883,
+    "roc_auc": 0.9190843758317806
+  },
+  "teste_total": 255,
+  "teste_alta": 34,
+  "teste_apontados": 45,
+  "teste_acertos": 24,
+  "medianas": {
+    "fixed acidity": {
+      "0": 7.8,
+      "1": 8.6
+    },
+    "volatile acidity": {
+      "0": 0.55,
+      "1": 0.36
+    },
+    "citric acid": {
+      "0": 0.24,
+      "1": 0.4
+    },
+    "residual sugar": {
+      "0": 2.2,
+      "1": 2.3
+    },
+    "chlorides": {
+      "0": 0.08,
+      "1": 0.071
+    },
+    "free sulfur dioxide": {
+      "0": 14.0,
+      "1": 12.0
+    },
+    "total sulfur dioxide": {
+      "0": 41.0,
+      "1": 27.0
+    },
+    "density": {
+      "0": 0.99675,
+      "1": 0.99549
+    },
+    "pH": {
+      "0": 3.31,
+      "1": 3.27
+    },
+    "sulphates": {
+      "0": 0.6,
+      "1": 0.74
+    },
+    "alcohol": {
+      "0": 10.0,
+      "1": 11.7
+    }
+  },
+  "faixas": {
+    "alcohol": [
+      0.7,
+      5.0,
+      14.2,
+      36.6
+    ],
+    "sulphates": [
+      3.8,
+      4.7,
+      15.8,
+      31.2
+    ],
+    "volatile acidity": [
+      31.2,
+      13.2,
+      6.2,
+      2.8
+    ]
+  },
+  "importancia": {
+    "alcohol": 0.20078959012479283,
+    "sulphates": 0.12031855468467066,
+    "volatile acidity": 0.10889018089279694,
+    "total sulfur dioxide": 0.09566988285456478,
+    "free sulfur dioxide": 0.045245067350858544,
+    "citric acid": 0.03155846994566542,
+    "density": 0.019066407306188624,
+    "fixed acidity": 0.007033062665170104,
+    "pH": 0.006532395807699747,
+    "residual sugar": -0.0010696669041612994,
+    "chlorides": -0.008098754877233383
+  }
+}
